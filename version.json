@@ -1,1 +1,6 @@
-{"versionCode": 17, "versionName": "1.8.7", "apk": "https://raw.githubusercontent.com/cineacom-svg/screen-translator-download/main/ScreenTranslator.apk", "notes": "자동 모드(여러 언어), 원문 크기·기울기 맞춤, 겹침 방지"}
+{
+ "versionCode": 18,
+ "versionName": "1.8.8",
+ "apk": "https://raw.githubusercontent.com/cineacom-svg/screen-translator-download/main/ScreenTranslator.apk",
+ "notes": "번역 글자 더 자연스럽게(굵은 글씨·배경색 테두리), 글자 크기 설정 반영, 겹침·중지 오류 수정, 짧은 한자/일본어 간판 인식 개선"
+}
