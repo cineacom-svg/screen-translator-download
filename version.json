@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "1.8.8",
+ "versionCode": 19,
+ "versionName": "1.8.9",
  "apk": "https://raw.githubusercontent.com/cineacom-svg/screen-translator-download/main/ScreenTranslator.apk",
- "notes": "번역 글자 더 자연스럽게(굵은 글씨·배경색 테두리), 글자 크기 설정 반영, 겹침·중지 오류 수정, 짧은 한자/일본어 간판 인식 개선"
+ "notes": "AI 번역 연결 안정화(더 빠르게, 안 되면 가벼운 모델로 다시 시도, 실패 이유 표시). 번역 버튼: 살짝 누르면 번역 중지, 길게 누르면 버튼 없애고 완전히 끄기"
 }
