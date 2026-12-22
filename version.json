@@ -1,6 +1,6 @@
 {
- "versionCode": 20,
- "versionName": "1.8.10",
+ "versionCode": 22,
+ "versionName": "1.9.0",
  "apk": "https://raw.githubusercontent.com/cineacom-svg/screen-translator-download/main/ScreenTranslator.apk",
- "notes": "화면 속 사진·그림에 있는 작은 글자도 번역되게 개선(글자를 키워서 읽기)"
+ "notes": "환율 계산기 추가: 홍콩 달러·마카오 파타카·원을 한 번에 계산(인터넷이 없으면 저장된 환율 사용)"
 }
