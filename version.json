@@ -1,6 +1,6 @@
 {
- "versionCode": 23,
- "versionName": "1.9.1",
+ "versionCode": 24,
+ "versionName": "1.9.2",
  "apk": "https://raw.githubusercontent.com/cineacom-svg/screen-translator-download/main/ScreenTranslator.apk",
- "notes": "사진·그림 속 글자는 AI가 화면을 직접 보고 읽어서 번역해요(AI 키 필요). 마카오·홍콩 환율계산기 포함"
+ "notes": "환율 계산기에서 통화 고르기: 중국·일본·태국·베트남·대만·싱가포르·말레이시아·필리핀·미국·유로 추가"
 }
